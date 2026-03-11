@@ -1,0 +1,44 @@
+.title{
+    text-align: center;
+}
+.title::before{
+    content: '\1f43e';
+}
+.title::after{
+    content:'\263a';
+}
+.link::before{
+    content:url(./assets/icons/access-point.svg);
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+}
+.link:hover::before{
+    content: url(./assets/icons/access-point-remove.svg);
+}
+.paper{
+    width: 200px;
+    height: 200px;
+    margin:auto;
+    background-color: pink;
+    position: relative;
+    box-shadow: -1px 1px 8px 10px rgba(210, 213, 223, 0.29);
+}
+.paper::after{
+    content: '';    
+    width: 200px;
+    height: 200px;
+    margin:auto;
+    background-color: pink;
+    position: absolute;
+}
+.paper::before{
+    background-color: rgb(255, 192, 253);
+    z-index: -2;
+    transform: rotate(3deg) translateX(2px);
+}
+.paper::after{
+    background-color: rgb(212, 192, 255);
+    z-index: -1;
+    transform: rotate(-2deg) translateY(2px);
+}
